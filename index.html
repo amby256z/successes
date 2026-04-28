@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="A-Z Home of Success - New curriculum textbooks, pamphlets, question banks, and practical books for O-Level and A-Level students">
+    <meta name="author" content="AmbroseTech">
+    <title>A-Z Home of Success | New Curriculum Books for O & A Level</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="#">
+</head>
+<body>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/0777631638" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>Order Now</span>
+    </a>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <a href="#">
+                        <i class="fas fa-book-open"></i>
+                        <span>A-Z <span class="highlight">Home of Success</span></span>
+                    </a>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#books">Books</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="search-cart">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search books...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+                
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#books">Books</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-badge">New Curriculum 2024-2026</div>
+                        <h1>Your Academic <span class="highlight">Success</span> Starts Here</h1>
+                        <p>New Curriculum Textbooks | Pamphlets | Question Banks | Practical Books for O-Level & A-Level</p>
+                        <div class="hero-buttons">
+                            <a href="#books" class="btn btn-primary">Browse Books <i class="fas fa-arrow-right"></i></a>
+                            <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat"><span>500+</span> Books</div>
+                            <div class="stat"><span>100%</span> New Curriculum</div>
+                            <div class="stat"><span>24/7</span> Support</div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="floating-books">
+                            <i class="fas fa-book"></i>
+                            <i class="fas fa-graduation-cap"></i>
+                            <i class="fas fa-pen-fancy"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Browse by <span class="highlight">Category</span></h2>
+                    <p>Find exactly what you need for your level</p>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-card" data-category="textbook">
+                        <i class="fas fa-book"></i>
+                        <h3>Textbooks</h3>
+                        <p>Complete course coverage</p>
+                    </div>
+                    <div class="category-card" data-category="pamphlet">
+                        <i class="fas fa-file-alt"></i>
+                        <h3>Pamphlets</h3>
+                        <p>Quick revision guides</p>
+                    </div>
+                    <div class="category-card" data-category="question-bank">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>Question Banks</h3>
+                        <p>Past papers & practice</p>
+                    </div>
+                    <div class="category-card" data-category="practical">
+                        <i class="fas fa-flask"></i>
+                        <h3>Practical Books</h3>
+                        <p>Hands-on experiments</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Books Carousel Section -->
+        <section id="books" class="books">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured <span class="highlight">Books</span></h2>
+                    <p>New curriculum books for O-Level (S1-S4) and A-Level (S5-S6)</p>
+                </div>
+                
+                <!-- Category Filter Buttons -->
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Books</button>
+                    <button class="filter-btn" data-filter="textbook">Textbooks</button>
+                    <button class="filter-btn" data-filter="pamphlet">Pamphlets</button>
+                    <button class="filter-btn" data-filter="question-bank">Question Banks</button>
+                    <button class="filter-btn" data-filter="practical">Practical Books</button>
+                </div>
+
+                <!-- Auto-sliding Books Grid -->
+                <div class="books-slider-container">
+                    <div class="books-grid" id="booksGrid">
+                        <!-- Books will be loaded here by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-btn next-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Choose <span class="highlight">A-Z Home of Success</span></h2>
+                    <p>We make learning materials accessible to every student</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-brain"></i>
+                        <h3>New Curriculum</h3>
+                        <p>All books follow the updated Ugandan syllabus for O-Level and A-Level</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-tags"></i>
+                        <h3>Affordable Prices</h3>
+                        <p>Best prices for students with discounts on bulk purchases</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-truck"></i>
+                        <h3>Fast Delivery</h3>
+                        <p>Free delivery within campus area. Nationwide shipping available</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-headset"></i>
+                        <h3>24/7 Support</h3>
+                        <p>Call or WhatsApp us anytime for inquiries</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2>Get in <span class="highlight">Touch</span></h2>
+                        <p>Have questions about our books? Reach out to us</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h3>Call / WhatsApp</h3>
+                                    <a href="tel:0777631638">0777 631 638</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h3>Email</h3>
+                                    <a href="mailto:ambroseegwang5@gmail.com">ambroseegwang5@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h3>Location</h3>
+                                    <p>Campus Area, Uganda (Free Delivery)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <h3>Send us a message</h3>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Your Phone Number">
+                        <select>
+                            <option>Select Book Category</option>
+                            <option>Textbook</option>
+                            <option>Pamphlet</option>
+                            <option>Question Bank</option>
+                            <option>Practical Book</option>
+                        </select>
+                        <textarea rows="4" placeholder="Tell us which books you need..."></textarea>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3><i class="fas fa-book-open"></i> A-Z Home of Success</h3>
+                    <p>Your trusted source for new curriculum educational materials</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#books">Books</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <p>Monday - Saturday: 8am - 8pm</p>
+                    <p>Sunday: 10am - 4pm</p>
+                    <p>Emergency: 24/7 via WhatsApp</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> A-Z Home of Success. All rights reserved.</p>
+                <p class="watermark"><strong>Developed by AmbroseTech | 0777631638</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
